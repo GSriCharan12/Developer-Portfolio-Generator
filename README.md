@@ -2,8 +2,6 @@
 
 Zenith Portfolio is an ultra-premium **Markdown Editor & Live Preview** ecosystem designed exclusively for architects, developers, and the discerning elite. Built with a focus on **cinematic aesthetics** and **narrative storytelling**, it transforms your raw code into a high-fidelity portfolio experience.
 
-![Zenith Preview](https://via.placeholder.com/1200x600/0b0f19/818cf8?text=Zenith+Portfolio+Experience)
-
 ## 💎 Features of Excellence
 
 - **Zenith Core Editor**: A high-contrast, distraction-free environment with real-time line numbering and terminal-grade feedback.
